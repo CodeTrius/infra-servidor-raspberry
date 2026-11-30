@@ -1,0 +1,238 @@
+{
+  "articles": {
+    "columns": [
+      "id",
+      "date",
+      "title",
+      "excerpt"
+    ],
+    "relations": {}
+  },
+  "categories": {
+    "columns": [
+      "id",
+      "created_at",
+      "name",
+      "parent_id"
+    ],
+    "relations": {
+      "categories": {
+        "column": "parent_id",
+        "targetColumn": "id"
+      }
+    }
+  },
+  "contacts": {
+    "columns": [
+      "id",
+      "created_at",
+      "name",
+      "email",
+      "message"
+    ],
+    "relations": {}
+  },
+  "content_categories": {
+    "columns": [
+      "id",
+      "name",
+      "parent_id"
+    ],
+    "relations": {
+      "content_categories": {
+        "column": "parent_id",
+        "targetColumn": "id"
+      }
+    }
+  },
+  "content_comments": {
+    "columns": [
+      "id",
+      "post_id",
+      "user_id",
+      "body",
+      "is_deleted",
+      "created_at",
+      "updated_at"
+    ],
+    "relations": {
+      "content_posts": {
+        "column": "post_id",
+        "targetColumn": "id"
+      },
+      "profiles": {
+        "column": "user_id",
+        "targetColumn": "id"
+      }
+    }
+  },
+  "content_modules": {
+    "columns": [
+      "id",
+      "category_id",
+      "name",
+      "module_order",
+      "created_at"
+    ],
+    "relations": {
+      "content_categories": {
+        "column": "category_id",
+        "targetColumn": "id"
+      }
+    }
+  },
+  "content_posts": {
+    "columns": [
+      "id",
+      "created_at",
+      "user_id",
+      "title",
+      "content",
+      "part_number",
+      "is_published",
+      "publish_at",
+      "category_id",
+      "favorites_count",
+      "file_url",
+      "video_url",
+      "file_display_name",
+      "video_display_name",
+      "quiz_data",
+      "module_id",
+      "lesson_number",
+      "author_name"
+    ],
+    "relations": {
+      "content_categories": {
+        "column": "category_id",
+        "targetColumn": "id"
+      },
+      "content_modules": {
+        "column": "module_id",
+        "targetColumn": "id"
+      },
+      "profiles": {
+        "column": "user_id",
+        "targetColumn": "id"
+      }
+    }
+  },
+  "post_views": {
+    "columns": [
+      "id",
+      "created_at",
+      "post_id",
+      "user_id",
+      "viewed_at"
+    ],
+    "relations": {
+      "content_posts": {
+        "column": "post_id",
+        "targetColumn": "id"
+      },
+      "profiles": {
+        "column": "user_id",
+        "targetColumn": "id"
+      }
+    }
+  },
+  "profiles": {
+    "columns": [
+      "id",
+      "role",
+      "full_name",
+      "username"
+    ],
+    "relations": {}
+  },
+  "projects": {
+    "columns": [
+      "id",
+      "created_at",
+      "title",
+      "description",
+      "discipline",
+      "file_url",
+      "image_url",
+      "excerpt",
+      "user_id",
+      "category_id",
+      "thumbnail_url",
+      "author_name"
+    ],
+    "relations": {
+      "categories": {
+        "column": "category_id",
+        "targetColumn": "id"
+      },
+      "profiles": {
+        "column": "user_id",
+        "targetColumn": "id"
+      }
+    }
+  },
+  "tool_visibility": {
+    "columns": [
+      "tool_slug",
+      "is_enabled",
+      "updated_at"
+    ],
+    "relations": {}
+  },
+  "user_content_progress": {
+    "columns": [
+      "user_id",
+      "module_id",
+      "post_id",
+      "first_visited_at",
+      "last_visited_at"
+    ],
+    "relations": {
+      "content_modules": {
+        "column": "module_id",
+        "targetColumn": "id"
+      },
+      "content_posts": {
+        "column": "post_id",
+        "targetColumn": "id"
+      }
+    }
+  },
+  "user_post_favorites": {
+    "columns": [
+      "user_id",
+      "post_id",
+      "created_at"
+    ],
+    "relations": {
+      "content_posts": {
+        "column": "post_id",
+        "targetColumn": "id"
+      },
+      "profiles": {
+        "column": "user_id",
+        "targetColumn": "id"
+      }
+    }
+  },
+  "user_weekly_focus_progress": {
+    "columns": [
+      "user_id",
+      "area_category_id",
+      "week_start",
+      "focus_seconds",
+      "created_at",
+      "updated_at"
+    ],
+    "relations": {
+      "content_categories": {
+        "column": "area_category_id",
+        "targetColumn": "id"
+      },
+      "profiles": {
+        "column": "user_id",
+        "targetColumn": "id"
+      }
+    }
+  }
+}

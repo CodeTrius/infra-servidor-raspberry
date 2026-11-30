@@ -1,0 +1,10 @@
+[Unit]
+Description=Publish scheduled ArchiLyra content
+After=postgresql.service
+
+[Service]
+Type=oneshot
+User=postgres
+ExecStart=/usr/bin/psql -X -v ON_ERROR_STOP=1 -d localserver -c "SELECT public.publish_scheduled_posts()"
+NoNewPrivileges=true
+ProtectHome=true

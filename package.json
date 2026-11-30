@@ -1,0 +1,30 @@
+{
+  "name": "archilyra-local-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file=.env server/index.js",
+    "test": "node --test test/*.test.js",
+    "build": "node scripts/build.mjs",
+    "export": "node scripts/export.mjs",
+    "import": "node --env-file=.env scripts/import.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "connect-pg-simple": "^10.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "nodemailer": "^10.0.12",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.10",
+    "playwright-core": "^1.63.0",
+    "supertest": "^7.1.4"
+  }
+}

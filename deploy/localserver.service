@@ -1,0 +1,27 @@
+[Unit]
+Description=ArchiLyra local API
+After=network.target postgresql.service
+Requires=postgresql.service
+
+[Service]
+Type=simple
+User=localserver
+Group=localserver
+WorkingDirectory=/opt/localserver
+EnvironmentFile=/etc/localserver.env
+Environment=NODE_ENV=production
+Environment=NODE_OPTIONS=--max-old-space-size=192
+ExecStart=/usr/bin/node /opt/localserver/server/index.js
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/localserver/uploads
+MemoryMax=300M
+TasksMax=32
+
+[Install]
+WantedBy=multi-user.target

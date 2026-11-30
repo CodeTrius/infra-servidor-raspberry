@@ -1,0 +1,2354 @@
+{
+  "date": "2026-09-29",
+  "project": "hxrznwmxaazhnysmytwz",
+  "columns": [
+    {
+      "schema_name": "public",
+      "table_name": "articles",
+      "ordinal": 1,
+      "name": "id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "a",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "articles",
+      "ordinal": 2,
+      "name": "date",
+      "data_type": "timestamp with time zone",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "articles",
+      "ordinal": 3,
+      "name": "title",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "articles",
+      "ordinal": 4,
+      "name": "excerpt",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "categories",
+      "ordinal": 1,
+      "name": "id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "a",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "categories",
+      "ordinal": 2,
+      "name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "categories",
+      "ordinal": 3,
+      "name": "name",
+      "data_type": "text",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "categories",
+      "ordinal": 4,
+      "name": "parent_id",
+      "data_type": "bigint",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "contacts",
+      "ordinal": 1,
+      "name": "id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "a",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "contacts",
+      "ordinal": 2,
+      "name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "contacts",
+      "ordinal": 3,
+      "name": "name",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "contacts",
+      "ordinal": 4,
+      "name": "email",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "contacts",
+      "ordinal": 5,
+      "name": "message",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_categories",
+      "ordinal": 1,
+      "name": "id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "a",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_categories",
+      "ordinal": 2,
+      "name": "name",
+      "data_type": "text",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_categories",
+      "ordinal": 3,
+      "name": "parent_id",
+      "data_type": "bigint",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "ordinal": 1,
+      "name": "id",
+      "data_type": "uuid",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "gen_random_uuid()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "ordinal": 2,
+      "name": "post_id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "ordinal": 3,
+      "name": "user_id",
+      "data_type": "uuid",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "ordinal": 4,
+      "name": "body",
+      "data_type": "text",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "ordinal": 5,
+      "name": "is_deleted",
+      "data_type": "boolean",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "false",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "ordinal": 6,
+      "name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "ordinal": 7,
+      "name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_modules",
+      "ordinal": 1,
+      "name": "id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "d",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_modules",
+      "ordinal": 2,
+      "name": "category_id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_modules",
+      "ordinal": 3,
+      "name": "name",
+      "data_type": "text",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_modules",
+      "ordinal": 4,
+      "name": "module_order",
+      "data_type": "integer",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_modules",
+      "ordinal": 5,
+      "name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 1,
+      "name": "id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "a",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 2,
+      "name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 3,
+      "name": "user_id",
+      "data_type": "uuid",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 4,
+      "name": "title",
+      "data_type": "text",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 5,
+      "name": "content",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 6,
+      "name": "part_number",
+      "data_type": "integer",
+      "not_null": true,
+      "identity_kind": "d",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 7,
+      "name": "is_published",
+      "data_type": "boolean",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "false",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 8,
+      "name": "publish_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 9,
+      "name": "category_id",
+      "data_type": "bigint",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 10,
+      "name": "favorites_count",
+      "data_type": "integer",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "0",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 11,
+      "name": "file_url",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 12,
+      "name": "video_url",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 13,
+      "name": "file_display_name",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 14,
+      "name": "video_display_name",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 15,
+      "name": "quiz_data",
+      "data_type": "jsonb",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 16,
+      "name": "module_id",
+      "data_type": "bigint",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 17,
+      "name": "lesson_number",
+      "data_type": "integer",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "ordinal": 18,
+      "name": "author_name",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts_backup_formulas",
+      "ordinal": 1,
+      "name": "id",
+      "data_type": "bigint",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts_backup_formulas",
+      "ordinal": 2,
+      "name": "title",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts_backup_formulas",
+      "ordinal": 3,
+      "name": "is_published",
+      "data_type": "boolean",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts_backup_formulas",
+      "ordinal": 4,
+      "name": "content",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts_backup_formulas",
+      "ordinal": 5,
+      "name": "salvo_em",
+      "data_type": "timestamp with time zone",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "post_views",
+      "ordinal": 1,
+      "name": "id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "a",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "post_views",
+      "ordinal": 2,
+      "name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "post_views",
+      "ordinal": 3,
+      "name": "post_id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "post_views",
+      "ordinal": 4,
+      "name": "user_id",
+      "data_type": "uuid",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "post_views",
+      "ordinal": 5,
+      "name": "viewed_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "profiles",
+      "ordinal": 1,
+      "name": "id",
+      "data_type": "uuid",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "profiles",
+      "ordinal": 2,
+      "name": "role",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "profiles",
+      "ordinal": 3,
+      "name": "full_name",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": "{authenticated=w/postgres}"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "ordinal": 1,
+      "name": "id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "d",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "ordinal": 2,
+      "name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "ordinal": 3,
+      "name": "title",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "ordinal": 4,
+      "name": "description",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "ordinal": 5,
+      "name": "discipline",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "ordinal": 6,
+      "name": "file_url",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "ordinal": 7,
+      "name": "image_url",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "ordinal": 8,
+      "name": "excerpt",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "ordinal": 9,
+      "name": "user_id",
+      "data_type": "uuid",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "ordinal": 10,
+      "name": "category_id",
+      "data_type": "bigint",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "ordinal": 11,
+      "name": "thumbnail_url",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "ordinal": 12,
+      "name": "author_name",
+      "data_type": "text",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "tool_visibility",
+      "ordinal": 1,
+      "name": "tool_slug",
+      "data_type": "text",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "tool_visibility",
+      "ordinal": 2,
+      "name": "is_enabled",
+      "data_type": "boolean",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "true",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "tool_visibility",
+      "ordinal": 3,
+      "name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_content_progress",
+      "ordinal": 1,
+      "name": "user_id",
+      "data_type": "uuid",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_content_progress",
+      "ordinal": 2,
+      "name": "module_id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_content_progress",
+      "ordinal": 3,
+      "name": "post_id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_content_progress",
+      "ordinal": 4,
+      "name": "first_visited_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "timezone('utc'::text, now())",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_content_progress",
+      "ordinal": 5,
+      "name": "last_visited_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "timezone('utc'::text, now())",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_post_favorites",
+      "ordinal": 1,
+      "name": "user_id",
+      "data_type": "uuid",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_post_favorites",
+      "ordinal": 2,
+      "name": "post_id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_post_favorites",
+      "ordinal": 3,
+      "name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": false,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_weekly_focus_progress",
+      "ordinal": 1,
+      "name": "user_id",
+      "data_type": "uuid",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_weekly_focus_progress",
+      "ordinal": 2,
+      "name": "area_category_id",
+      "data_type": "bigint",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_weekly_focus_progress",
+      "ordinal": 3,
+      "name": "week_start",
+      "data_type": "date",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": null,
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_weekly_focus_progress",
+      "ordinal": 4,
+      "name": "focus_seconds",
+      "data_type": "integer",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "0",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_weekly_focus_progress",
+      "ordinal": 5,
+      "name": "created_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_weekly_focus_progress",
+      "ordinal": 6,
+      "name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "not_null": true,
+      "identity_kind": "",
+      "generated_kind": "",
+      "default_expression": "now()",
+      "acl": null
+    }
+  ],
+  "constraints": [
+    {
+      "schema_name": "public",
+      "table_name": "articles",
+      "name": "articles_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "categories",
+      "name": "categories_name_key",
+      "type": "u",
+      "validated": true,
+      "definition": "UNIQUE (name)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "categories",
+      "name": "categories_parent_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (parent_id) REFERENCES categories(id) ON UPDATE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "categories",
+      "name": "categories_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "contacts",
+      "name": "contacts_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_categories",
+      "name": "content_categories_name_key",
+      "type": "u",
+      "validated": true,
+      "definition": "UNIQUE (name)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_categories",
+      "name": "content_categories_parent_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (parent_id) REFERENCES content_categories(id) ON UPDATE CASCADE ON DELETE SET NULL"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_categories",
+      "name": "content_categories_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "name": "content_comments_body_check",
+      "type": "c",
+      "validated": true,
+      "definition": "CHECK (char_length(TRIM(BOTH FROM body)) >= 1 AND char_length(TRIM(BOTH FROM body)) <= 1200)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "name": "content_comments_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "name": "content_comments_post_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (post_id) REFERENCES content_posts(id) ON DELETE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "name": "content_comments_user_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_modules",
+      "name": "content_modules_category_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (category_id) REFERENCES content_categories(id) ON DELETE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_modules",
+      "name": "content_modules_category_id_module_order_key",
+      "type": "u",
+      "validated": true,
+      "definition": "UNIQUE (category_id, module_order)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_modules",
+      "name": "content_modules_category_id_name_key",
+      "type": "u",
+      "validated": true,
+      "definition": "UNIQUE (category_id, name)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_modules",
+      "name": "content_modules_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "name": "content_posts_category_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (category_id) REFERENCES content_categories(id) ON UPDATE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "name": "content_posts_module_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (module_id) REFERENCES content_modules(id) ON DELETE SET NULL"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "name": "content_posts_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "name": "content_posts_user_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON UPDATE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "post_views",
+      "name": "post_views_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "post_views",
+      "name": "post_views_post_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (post_id) REFERENCES content_posts(id) ON DELETE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "post_views",
+      "name": "post_views_user_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON UPDATE CASCADE ON DELETE SET NULL"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "profiles",
+      "name": "profiles_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (id) REFERENCES auth.users(id) ON DELETE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "profiles",
+      "name": "profiles_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "name": "projects_category_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (category_id) REFERENCES categories(id) ON UPDATE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "name": "projects_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "name": "projects_user_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON UPDATE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "tool_visibility",
+      "name": "tool_visibility_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (tool_slug)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_content_progress",
+      "name": "user_content_progress_module_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (module_id) REFERENCES content_modules(id) ON DELETE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_content_progress",
+      "name": "user_content_progress_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (user_id, post_id)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_content_progress",
+      "name": "user_content_progress_post_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (post_id) REFERENCES content_posts(id) ON DELETE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_content_progress",
+      "name": "user_content_progress_user_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_post_favorites",
+      "name": "user_post_favorites_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (user_id, post_id)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_post_favorites",
+      "name": "user_post_favorites_post_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (post_id) REFERENCES content_posts(id) ON DELETE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_post_favorites",
+      "name": "user_post_favorites_user_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_weekly_focus_progress",
+      "name": "user_weekly_focus_progress_area_category_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (area_category_id) REFERENCES content_categories(id) ON DELETE CASCADE"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_weekly_focus_progress",
+      "name": "user_weekly_focus_progress_focus_seconds_check",
+      "type": "c",
+      "validated": true,
+      "definition": "CHECK (focus_seconds >= 0)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_weekly_focus_progress",
+      "name": "user_weekly_focus_progress_pkey",
+      "type": "p",
+      "validated": true,
+      "definition": "PRIMARY KEY (user_id, area_category_id, week_start)"
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_weekly_focus_progress",
+      "name": "user_weekly_focus_progress_user_id_fkey",
+      "type": "f",
+      "validated": true,
+      "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE"
+    }
+  ],
+  "indexes": [
+    {
+      "schema_name": "public",
+      "table_name": "articles",
+      "name": "articles_pkey",
+      "definition": "CREATE UNIQUE INDEX articles_pkey ON public.articles USING btree (id)",
+      "idx_scan": 23
+    },
+    {
+      "schema_name": "public",
+      "table_name": "categories",
+      "name": "categories_name_key",
+      "definition": "CREATE UNIQUE INDEX categories_name_key ON public.categories USING btree (name)",
+      "idx_scan": 0
+    },
+    {
+      "schema_name": "public",
+      "table_name": "categories",
+      "name": "categories_pkey",
+      "definition": "CREATE UNIQUE INDEX categories_pkey ON public.categories USING btree (id)",
+      "idx_scan": 21512
+    },
+    {
+      "schema_name": "public",
+      "table_name": "categories",
+      "name": "idx_categories_parent_id",
+      "definition": "CREATE INDEX idx_categories_parent_id ON public.categories USING btree (parent_id)",
+      "idx_scan": 0
+    },
+    {
+      "schema_name": "public",
+      "table_name": "contacts",
+      "name": "contacts_pkey",
+      "definition": "CREATE UNIQUE INDEX contacts_pkey ON public.contacts USING btree (id)",
+      "idx_scan": 41
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_categories",
+      "name": "content_categories_name_key",
+      "definition": "CREATE UNIQUE INDEX content_categories_name_key ON public.content_categories USING btree (name)",
+      "idx_scan": 9463
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_categories",
+      "name": "content_categories_pkey",
+      "definition": "CREATE UNIQUE INDEX content_categories_pkey ON public.content_categories USING btree (id)",
+      "idx_scan": 10093
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_categories",
+      "name": "idx_content_categories_parent_id",
+      "definition": "CREATE INDEX idx_content_categories_parent_id ON public.content_categories USING btree (parent_id)",
+      "idx_scan": 2
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "name": "content_comments_pkey",
+      "definition": "CREATE UNIQUE INDEX content_comments_pkey ON public.content_comments USING btree (id)",
+      "idx_scan": 10
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "name": "content_comments_post_created_idx",
+      "definition": "CREATE INDEX content_comments_post_created_idx ON public.content_comments USING btree (post_id, created_at) WHERE (is_deleted = false)",
+      "idx_scan": 3313
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_comments",
+      "name": "content_comments_user_idx",
+      "definition": "CREATE INDEX content_comments_user_idx ON public.content_comments USING btree (user_id)",
+      "idx_scan": 0
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_modules",
+      "name": "content_modules_category_id_module_order_key",
+      "definition": "CREATE UNIQUE INDEX content_modules_category_id_module_order_key ON public.content_modules USING btree (category_id, module_order)",
+      "idx_scan": 0
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_modules",
+      "name": "content_modules_category_id_name_key",
+      "definition": "CREATE UNIQUE INDEX content_modules_category_id_name_key ON public.content_modules USING btree (category_id, name)",
+      "idx_scan": 3
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_modules",
+      "name": "content_modules_pkey",
+      "definition": "CREATE UNIQUE INDEX content_modules_pkey ON public.content_modules USING btree (id)",
+      "idx_scan": 49076
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_modules",
+      "name": "idx_content_modules_category_order",
+      "definition": "CREATE INDEX idx_content_modules_category_order ON public.content_modules USING btree (category_id, module_order)",
+      "idx_scan": 471
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "name": "content_posts_pkey",
+      "definition": "CREATE UNIQUE INDEX content_posts_pkey ON public.content_posts USING btree (id)",
+      "idx_scan": 19232
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "name": "idx_content_posts_category_id",
+      "definition": "CREATE INDEX idx_content_posts_category_id ON public.content_posts USING btree (category_id)",
+      "idx_scan": 5797
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "name": "idx_content_posts_module_lesson",
+      "definition": "CREATE INDEX idx_content_posts_module_lesson ON public.content_posts USING btree (module_id, lesson_number)",
+      "idx_scan": 3429
+    },
+    {
+      "schema_name": "public",
+      "table_name": "content_posts",
+      "name": "idx_content_posts_user_id",
+      "definition": "CREATE INDEX idx_content_posts_user_id ON public.content_posts USING btree (user_id)",
+      "idx_scan": 17
+    },
+    {
+      "schema_name": "public",
+      "table_name": "post_views",
+      "name": "idx_post_views_post_id",
+      "definition": "CREATE INDEX idx_post_views_post_id ON public.post_views USING btree (post_id)",
+      "idx_scan": 0
+    },
+    {
+      "schema_name": "public",
+      "table_name": "post_views",
+      "name": "idx_post_views_user_id",
+      "definition": "CREATE INDEX idx_post_views_user_id ON public.post_views USING btree (user_id)",
+      "idx_scan": 0
+    },
+    {
+      "schema_name": "public",
+      "table_name": "post_views",
+      "name": "post_views_pkey",
+      "definition": "CREATE UNIQUE INDEX post_views_pkey ON public.post_views USING btree (id)",
+      "idx_scan": 13
+    },
+    {
+      "schema_name": "public",
+      "table_name": "profiles",
+      "name": "profiles_full_name_login_unique_idx",
+      "definition": "CREATE UNIQUE INDEX profiles_full_name_login_unique_idx ON public.profiles USING btree (lower(btrim(full_name))) WHERE ((full_name IS NOT NULL) AND (btrim(full_name) <> ''::text))",
+      "idx_scan": 0
+    },
+    {
+      "schema_name": "public",
+      "table_name": "profiles",
+      "name": "profiles_pkey",
+      "definition": "CREATE UNIQUE INDEX profiles_pkey ON public.profiles USING btree (id)",
+      "idx_scan": 40981
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "name": "idx_projects_category_id",
+      "definition": "CREATE INDEX idx_projects_category_id ON public.projects USING btree (category_id)",
+      "idx_scan": 0
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "name": "idx_projects_user_id",
+      "definition": "CREATE INDEX idx_projects_user_id ON public.projects USING btree (user_id)",
+      "idx_scan": 0
+    },
+    {
+      "schema_name": "public",
+      "table_name": "projects",
+      "name": "projects_pkey",
+      "definition": "CREATE UNIQUE INDEX projects_pkey ON public.projects USING btree (id)",
+      "idx_scan": 88
+    },
+    {
+      "schema_name": "public",
+      "table_name": "tool_visibility",
+      "name": "tool_visibility_pkey",
+      "definition": "CREATE UNIQUE INDEX tool_visibility_pkey ON public.tool_visibility USING btree (tool_slug)",
+      "idx_scan": 16
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_content_progress",
+      "name": "idx_user_content_progress_module_id",
+      "definition": "CREATE INDEX idx_user_content_progress_module_id ON public.user_content_progress USING btree (module_id)",
+      "idx_scan": 26
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_content_progress",
+      "name": "idx_user_content_progress_post_id",
+      "definition": "CREATE INDEX idx_user_content_progress_post_id ON public.user_content_progress USING btree (post_id)",
+      "idx_scan": 0
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_content_progress",
+      "name": "user_content_progress_pkey",
+      "definition": "CREATE UNIQUE INDEX user_content_progress_pkey ON public.user_content_progress USING btree (user_id, post_id)",
+      "idx_scan": 1325
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_content_progress",
+      "name": "user_content_progress_user_module_idx",
+      "definition": "CREATE INDEX user_content_progress_user_module_idx ON public.user_content_progress USING btree (user_id, module_id, last_visited_at DESC)",
+      "idx_scan": 176
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_post_favorites",
+      "name": "idx_user_post_favorites_post_id",
+      "definition": "CREATE INDEX idx_user_post_favorites_post_id ON public.user_post_favorites USING btree (post_id)",
+      "idx_scan": 0
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_post_favorites",
+      "name": "user_post_favorites_pkey",
+      "definition": "CREATE UNIQUE INDEX user_post_favorites_pkey ON public.user_post_favorites USING btree (user_id, post_id)",
+      "idx_scan": 1670
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_weekly_focus_progress",
+      "name": "idx_user_weekly_focus_progress_area_category_id",
+      "definition": "CREATE INDEX idx_user_weekly_focus_progress_area_category_id ON public.user_weekly_focus_progress USING btree (area_category_id)",
+      "idx_scan": 0
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_weekly_focus_progress",
+      "name": "user_weekly_focus_progress_pkey",
+      "definition": "CREATE UNIQUE INDEX user_weekly_focus_progress_pkey ON public.user_weekly_focus_progress USING btree (user_id, area_category_id, week_start)",
+      "idx_scan": 1483
+    },
+    {
+      "schema_name": "public",
+      "table_name": "user_weekly_focus_progress",
+      "name": "user_weekly_focus_progress_user_week_idx",
+      "definition": "CREATE INDEX user_weekly_focus_progress_user_week_idx ON public.user_weekly_focus_progress USING btree (user_id, week_start DESC)",
+      "idx_scan": 200
+    }
+  ],
+  "functions": [
+    {
+      "schema_name": "public",
+      "name": "auto_publish_content",
+      "arguments": "",
+      "returns": "void",
+      "security_definer": false,
+      "owner": "postgres",
+      "settings": [
+        "search_path=public"
+      ],
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.auto_publish_content()\n RETURNS void\n LANGUAGE plpgsql\n SET search_path TO 'public'\nAS $function$\nbegin\n  update public.content_posts\n  set is_published = true\n  where publish_at <= now() and is_published = false;\nend;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "get_daily_view_counts",
+      "arguments": "days_limit integer",
+      "returns": "TABLE(view_day date, view_count bigint)",
+      "security_definer": false,
+      "owner": "postgres",
+      "settings": [
+        "search_path=public"
+      ],
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.get_daily_view_counts(days_limit integer)\n RETURNS TABLE(view_day date, view_count bigint)\n LANGUAGE sql\n SET search_path TO 'public'\nAS $function$\n  SELECT\n    date_trunc('day', viewed_at)::date AS view_day,\n    COUNT(id) AS view_count\n  FROM\n    public.post_views\n  WHERE viewed_at >= NOW() - (days_limit || ' days')::interval\n  GROUP BY\n    view_day\n  ORDER BY\n    view_day;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "get_email_by_username",
+      "arguments": "p_username text",
+      "returns": "text",
+      "security_definer": true,
+      "owner": "postgres",
+      "settings": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres,service_role=X/postgres,anon=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": false,
+      "definition": "CREATE OR REPLACE FUNCTION public.get_email_by_username(p_username text)\n RETURNS text\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO ''\nAS $function$\n  select u.email\n  from public.profiles p\n  join auth.users u on u.id = p.id\n  where p_username is not null\n    and length(btrim(p_username)) between 3 and 120\n    and lower(btrim(p.full_name)) = lower(btrim(p_username))\n  limit 1;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "get_monthly_post_counts",
+      "arguments": "",
+      "returns": "TABLE(post_month date, post_count bigint)",
+      "security_definer": false,
+      "owner": "postgres",
+      "settings": [
+        "search_path=public"
+      ],
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.get_monthly_post_counts()\n RETURNS TABLE(post_month date, post_count bigint)\n LANGUAGE sql\n SET search_path TO 'public'\nAS $function$\n  SELECT\n    date_trunc('month', created_at)::date AS post_month,\n    COUNT(id) AS post_count\n  FROM\n    public.content_posts\n  GROUP BY\n    post_month\n  ORDER BY\n    post_month DESC;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "get_most_viewed_posts",
+      "arguments": "limit_count integer",
+      "returns": "TABLE(post_id bigint, title text, view_count bigint)",
+      "security_definer": false,
+      "owner": "postgres",
+      "settings": [
+        "search_path=public"
+      ],
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.get_most_viewed_posts(limit_count integer)\n RETURNS TABLE(post_id bigint, title text, view_count bigint)\n LANGUAGE plpgsql\n SET search_path TO 'public'\nAS $function$\nBEGIN\n  RETURN QUERY\n    SELECT\n      p.id,\n      p.title,\n      COUNT(v.id) AS views\n    FROM\n      public.content_posts AS p\n    JOIN\n      public.post_views AS v ON p.id = v.post_id\n    GROUP BY\n      p.id, p.title\n    ORDER BY\n      views DESC\n    LIMIT\n      limit_count;\nEND;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "get_next_part_number",
+      "arguments": "p_series_id bigint",
+      "returns": "integer",
+      "security_definer": false,
+      "owner": "postgres",
+      "settings": [
+        "search_path=public"
+      ],
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.get_next_part_number(p_series_id bigint)\n RETURNS integer\n LANGUAGE plpgsql\n SET search_path TO 'public'\nAS $function$\nDECLARE\n  max_part_number INT;\nBEGIN\n  SELECT MAX(part_number) INTO max_part_number\n  FROM public.content_posts\n  WHERE series_id = p_series_id;\n\n  RETURN COALESCE(max_part_number, 0) + 1;\nEND;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "get_post_details",
+      "arguments": "p_post_id bigint",
+      "returns": "json",
+      "security_definer": false,
+      "owner": "postgres",
+      "settings": [
+        "search_path=public"
+      ],
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.get_post_details(p_post_id bigint)\n RETURNS json\n LANGUAGE plpgsql\n SET search_path TO 'public'\nAS $function$\r\nDECLARE\r\n    post_details json;\r\nBEGIN\r\n    SELECT\r\n        json_build_object(\r\n            'id', cp.id,\r\n            'created_at', cp.created_at,\r\n            'user_id', cp.user_id,\r\n            'title', cp.title,\r\n            'content', cp.content,\r\n            'part_number', cp.part_number,\r\n            'is_published', cp.is_published,\r\n            'publish_at', cp.publish_at,\r\n            'category_id', cp.category_id,\r\n            'favorites_count', cp.favorites_count,\r\n            'file_url', cp.file_url,\r\n            'video_url', cp.video_url,\r\n            'file_display_name', cp.file_display_name,\r\n            'video_display_name', cp.video_display_name,\r\n            'quiz_data', cp.quiz_data,\r\n            'creator', json_build_object('full_name', p.full_name)\r\n        )\r\n    INTO post_details\r\n    FROM\r\n        content_posts cp\r\n    LEFT JOIN\r\n        profiles p ON cp.user_id = p.id\r\n    WHERE\r\n        cp.id = p_post_id;\r\n\r\n    RETURN post_details;\r\nEND;\r\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "get_series_post_counts",
+      "arguments": "",
+      "returns": "TABLE(series_id bigint, title text, post_count bigint)",
+      "security_definer": false,
+      "owner": "postgres",
+      "settings": [
+        "search_path=public"
+      ],
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.get_series_post_counts()\n RETURNS TABLE(series_id bigint, title text, post_count bigint)\n LANGUAGE plpgsql\n SET search_path TO 'public'\nAS $function$\nBEGIN\n  RETURN QUERY\n    SELECT\n      c.id AS series_id,\n      c.name AS title,\n      COUNT(p.id) AS post_count\n    FROM\n      -- CORREÇÃO AQUI: Usando a tabela correta para as categorias de conteúdo\n      public.content_categories AS c\n    JOIN\n      public.content_posts AS p ON c.id = p.category_id\n    GROUP BY\n      c.id, c.name\n    ORDER BY\n      post_count DESC;\nEND;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "get_user_role",
+      "arguments": "",
+      "returns": "text",
+      "security_definer": true,
+      "owner": "postgres",
+      "settings": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres,service_role=X/postgres,authenticated=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.get_user_role()\n RETURNS text\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO ''\nAS $function$\n  select p.role\n  from public.profiles p\n  where p.id = auth.uid();\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "handle_new_user",
+      "arguments": "",
+      "returns": "trigger",
+      "security_definer": true,
+      "owner": "postgres",
+      "settings": [
+        "search_path=public"
+      ],
+      "acl": "{postgres=X/postgres,service_role=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "definition": "CREATE OR REPLACE FUNCTION public.handle_new_user()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nbegin\n  -- Insere o ID, a role padrão 'user' e o nome completo vindo dos metadados do registro\n  insert into public.profiles (id, role, full_name)\n  values (new.id, 'user', new.raw_user_meta_data ->> 'full_name');\n  return new;\nend;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "increment_post_view",
+      "arguments": "p_post_id integer",
+      "returns": "void",
+      "security_definer": true,
+      "owner": "postgres",
+      "settings": [
+        "search_path=\"\""
+      ],
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.increment_post_view(p_post_id integer)\n RETURNS void\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\nbegin\n  insert into public.post_views (post_id)\n  select p.id\n  from public.content_posts p\n  where p.id = p_post_id\n    and p.is_published = true\n    and (p.publish_at is null or p.publish_at <= now());\nend;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "increment_weekly_focus_seconds",
+      "arguments": "p_area_category_id bigint, p_increment_seconds integer, p_week_start date",
+      "returns": "user_weekly_focus_progress",
+      "security_definer": true,
+      "owner": "postgres",
+      "settings": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres,service_role=X/postgres,authenticated=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.increment_weekly_focus_seconds(p_area_category_id bigint, p_increment_seconds integer, p_week_start date DEFAULT NULL::date)\n RETURNS user_weekly_focus_progress\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\ndeclare\n  current_user_id uuid := auth.uid();\n  effective_week_start date := coalesce(p_week_start, current_date);\n  updated_row public.user_weekly_focus_progress;\nbegin\n  if current_user_id is null then\n    raise exception 'Authentication required' using errcode = '42501';\n  end if;\n\n  if p_area_category_id is null or p_increment_seconds is null or p_increment_seconds <= 0 then\n    raise exception 'Invalid weekly focus payload' using errcode = '22023';\n  end if;\n\n  insert into public.user_weekly_focus_progress (\n    user_id,\n    area_category_id,\n    week_start,\n    focus_seconds\n  )\n  values (\n    current_user_id,\n    p_area_category_id,\n    effective_week_start,\n    p_increment_seconds\n  )\n  on conflict (user_id, area_category_id, week_start)\n  do update set\n    focus_seconds = public.user_weekly_focus_progress.focus_seconds + excluded.focus_seconds,\n    updated_at = now()\n  returning * into updated_row;\n\n  return updated_row;\nend;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "is_admin",
+      "arguments": "",
+      "returns": "boolean",
+      "security_definer": true,
+      "owner": "postgres",
+      "settings": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres,service_role=X/postgres,authenticated=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.is_admin()\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO ''\nAS $function$\n  select exists (\n    select 1\n    from public.profiles p\n    where p.id = auth.uid()\n      and p.role = 'admin'\n  );\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "prevent_profile_role_change",
+      "arguments": "",
+      "returns": "trigger",
+      "security_definer": true,
+      "owner": "postgres",
+      "settings": [
+        "search_path=\"\""
+      ],
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.prevent_profile_role_change()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\nbegin\n  if new.role is distinct from old.role\n     and auth.uid() is not null\n     and not public.is_admin() then\n    raise exception 'Only admins can change profile roles' using errcode = '42501';\n  end if;\n  return new;\nend;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "publish_scheduled_posts",
+      "arguments": "",
+      "returns": "void",
+      "security_definer": false,
+      "owner": "postgres",
+      "settings": [
+        "search_path=public"
+      ],
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.publish_scheduled_posts()\n RETURNS void\n LANGUAGE plpgsql\n SET search_path TO 'public'\nAS $function$\nBEGIN\n  UPDATE content_posts\n  SET is_published = TRUE\n  WHERE \n    is_published = FALSE AND\n    publish_at IS NOT NULL AND\n    publish_at <= NOW();\nEND;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "search_posts",
+      "arguments": "search_term text",
+      "returns": "SETOF content_posts",
+      "security_definer": false,
+      "owner": "postgres",
+      "settings": [
+        "search_path=public"
+      ],
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.search_posts(search_term text)\n RETURNS SETOF content_posts\n LANGUAGE plpgsql\n SET search_path TO 'public'\nAS $function$\nBEGIN\n  RETURN QUERY\n  SELECT cp.*\n  FROM content_posts cp\n  LEFT JOIN content_categories cc ON cp.category_id = cc.id\n  WHERE\n    cp.is_published = TRUE AND (\n      cp.title ILIKE '%' || search_term || '%' OR\n      cc.name ILIKE '%' || search_term || '%'\n    );\nEND;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "set_content_comments_updated_at",
+      "arguments": "",
+      "returns": "trigger",
+      "security_definer": false,
+      "owner": "postgres",
+      "settings": [
+        "search_path=public"
+      ],
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.set_content_comments_updated_at()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'public'\nAS $function$\nbegin\n  new.updated_at = now();\n  return new;\nend;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "set_user_weekly_focus_updated_at",
+      "arguments": "",
+      "returns": "trigger",
+      "security_definer": false,
+      "owner": "postgres",
+      "settings": [
+        "search_path=public"
+      ],
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "anon_execute": true,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.set_user_weekly_focus_updated_at()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'public'\nAS $function$\nbegin\n  new.updated_at = now();\n  return new;\nend;\n$function$\n"
+    },
+    {
+      "schema_name": "public",
+      "name": "toggle_favorite",
+      "arguments": "post_id_to_toggle integer, user_id_to_check uuid",
+      "returns": "text",
+      "security_definer": true,
+      "owner": "postgres",
+      "settings": [
+        "search_path=\"\""
+      ],
+      "acl": "{postgres=X/postgres,service_role=X/postgres,authenticated=X/postgres}",
+      "anon_execute": false,
+      "authenticated_execute": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.toggle_favorite(post_id_to_toggle integer, user_id_to_check uuid)\n RETURNS text\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\ndeclare\n  current_user_id uuid := auth.uid();\n  affected_rows integer;\nbegin\n  if current_user_id is null then\n    raise exception 'Authentication required' using errcode = '42501';\n  end if;\n\n  if user_id_to_check is distinct from current_user_id then\n    raise exception 'Cannot toggle favorites for another user' using errcode = '42501';\n  end if;\n\n  if not exists (\n    select 1\n    from public.content_posts p\n    where p.id = post_id_to_toggle\n      and p.is_published = true\n      and (p.publish_at is null or p.publish_at <= now())\n  ) then\n    raise exception 'Post is not available for favorites' using errcode = '42501';\n  end if;\n\n  delete from public.user_post_favorites f\n  where f.post_id = post_id_to_toggle\n    and f.user_id = current_user_id;\n\n  get diagnostics affected_rows = row_count;\n\n  if affected_rows > 0 then\n    update public.content_posts p\n    set favorites_count = greatest(coalesce(p.favorites_count, 0) - 1, 0)\n    where p.id = post_id_to_toggle;\n\n    return 'unfavorited';\n  end if;\n\n  insert into public.user_post_favorites (post_id, user_id)\n  values (post_id_to_toggle, current_user_id)\n  on conflict (user_id, post_id) do nothing;\n\n  get diagnostics affected_rows = row_count;\n\n  if affected_rows > 0 then\n    update public.content_posts p\n    set favorites_count = coalesce(p.favorites_count, 0) + 1\n    where p.id = post_id_to_toggle;\n  end if;\n\n  return 'favorited';\nend;\n$function$\n"
+    }
+  ],
+  "policies": [
+    {
+      "schemaname": "cron",
+      "tablename": "job",
+      "policyname": "cron_job_policy",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "ALL",
+      "qual": "(username = CURRENT_USER)",
+      "with_check": null
+    },
+    {
+      "schemaname": "cron",
+      "tablename": "job_run_details",
+      "policyname": "cron_job_run_details_policy",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "ALL",
+      "qual": "(username = CURRENT_USER)",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "articles",
+      "policyname": "Admins can manage articles",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "ALL",
+      "qual": "(( SELECT profiles.role\n   FROM profiles\n  WHERE (profiles.id = auth.uid())) = 'admin'::text)",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "articles",
+      "policyname": "Public can view articles",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "true",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "categories",
+      "policyname": "Admins can manage categories",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "ALL",
+      "qual": "(( SELECT profiles.role\n   FROM profiles\n  WHERE (profiles.id = auth.uid())) = 'admin'::text)",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "categories",
+      "policyname": "Public can view categories",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "true",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "contacts",
+      "policyname": "Admins can view contact messages",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "(( SELECT profiles.role\n   FROM profiles\n  WHERE (profiles.id = auth.uid())) = 'admin'::text)",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "contacts",
+      "policyname": "Anyone can insert a contact message",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "INSERT",
+      "qual": null,
+      "with_check": "true"
+    },
+    {
+      "schemaname": "public",
+      "tablename": "content_categories",
+      "policyname": "Admins can manage content categories",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "ALL",
+      "qual": "(( SELECT profiles.role\n   FROM profiles\n  WHERE (profiles.id = auth.uid())) = 'admin'::text)",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "content_categories",
+      "policyname": "Public can view content categories",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "true",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "content_comments",
+      "policyname": "content_comments_insert_own",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "INSERT",
+      "qual": null,
+      "with_check": "((auth.uid() = user_id) AND (is_deleted = false))"
+    },
+    {
+      "schemaname": "public",
+      "tablename": "content_comments",
+      "policyname": "content_comments_select_visible",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "(is_deleted = false)",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "content_comments",
+      "policyname": "content_comments_update_own",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "UPDATE",
+      "qual": "(auth.uid() = user_id)",
+      "with_check": "(auth.uid() = user_id)"
+    },
+    {
+      "schemaname": "public",
+      "tablename": "content_modules",
+      "policyname": "content_modules_read_all",
+      "permissive": "PERMISSIVE",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "true",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "content_posts",
+      "policyname": "Admins can delete content posts",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "DELETE",
+      "qual": "(EXISTS ( SELECT 1\n   FROM profiles\n  WHERE ((profiles.id = ( SELECT auth.uid() AS uid)) AND (profiles.role = 'admin'::text))))",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "content_posts",
+      "policyname": "Admins can insert content posts",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "INSERT",
+      "qual": null,
+      "with_check": "(EXISTS ( SELECT 1\n   FROM profiles\n  WHERE ((profiles.id = ( SELECT auth.uid() AS uid)) AND (profiles.role = 'admin'::text))))"
+    },
+    {
+      "schemaname": "public",
+      "tablename": "content_posts",
+      "policyname": "Admins can update content posts",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "UPDATE",
+      "qual": "(EXISTS ( SELECT 1\n   FROM profiles\n  WHERE ((profiles.id = ( SELECT auth.uid() AS uid)) AND (profiles.role = 'admin'::text))))",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM profiles\n  WHERE ((profiles.id = ( SELECT auth.uid() AS uid)) AND (profiles.role = 'admin'::text))))"
+    },
+    {
+      "schemaname": "public",
+      "tablename": "content_posts",
+      "policyname": "Content posts are readable when public or admin",
+      "permissive": "PERMISSIVE",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(((is_published = true) AND ((publish_at IS NULL) OR (publish_at <= now()))) OR (EXISTS ( SELECT 1\n   FROM profiles\n  WHERE ((profiles.id = ( SELECT auth.uid() AS uid)) AND (profiles.role = 'admin'::text)))))",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "post_views",
+      "policyname": "Admins can view all view records",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "(( SELECT profiles.role\n   FROM profiles\n  WHERE (profiles.id = auth.uid())) = 'admin'::text)",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "profiles",
+      "policyname": "Admins can read all profiles",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "is_admin()",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "profiles",
+      "policyname": "Users can read own profile",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(id = auth.uid())",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "profiles",
+      "policyname": "Users can update own profile",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "UPDATE",
+      "qual": "(id = auth.uid())",
+      "with_check": "(id = auth.uid())"
+    },
+    {
+      "schemaname": "public",
+      "tablename": "projects",
+      "policyname": "Admins can delete projects",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "DELETE",
+      "qual": "(EXISTS ( SELECT 1\n   FROM profiles\n  WHERE ((profiles.id = ( SELECT auth.uid() AS uid)) AND (profiles.role = 'admin'::text))))",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "projects",
+      "policyname": "Admins or owners can update projects",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "UPDATE",
+      "qual": "((( SELECT auth.uid() AS uid) = user_id) OR (EXISTS ( SELECT 1\n   FROM profiles\n  WHERE ((profiles.id = ( SELECT auth.uid() AS uid)) AND (profiles.role = 'admin'::text)))))",
+      "with_check": "((( SELECT auth.uid() AS uid) = user_id) OR (EXISTS ( SELECT 1\n   FROM profiles\n  WHERE ((profiles.id = ( SELECT auth.uid() AS uid)) AND (profiles.role = 'admin'::text)))))"
+    },
+    {
+      "schemaname": "public",
+      "tablename": "projects",
+      "policyname": "Projects are publicly readable",
+      "permissive": "PERMISSIVE",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "true",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "projects",
+      "policyname": "Users can insert own projects",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "INSERT",
+      "qual": null,
+      "with_check": "(( SELECT auth.uid() AS uid) = user_id)"
+    },
+    {
+      "schemaname": "public",
+      "tablename": "tool_visibility",
+      "policyname": "Admins can manage tool visibility",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "ALL",
+      "qual": "(( SELECT p.role\n   FROM profiles p\n  WHERE (p.id = ( SELECT auth.uid() AS uid))) = 'admin'::text)",
+      "with_check": "(( SELECT p.role\n   FROM profiles p\n  WHERE (p.id = ( SELECT auth.uid() AS uid))) = 'admin'::text)"
+    },
+    {
+      "schemaname": "public",
+      "tablename": "tool_visibility",
+      "policyname": "Public can read tool visibility",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "true",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "user_content_progress",
+      "policyname": "Users can insert their own lesson progress",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "INSERT",
+      "qual": null,
+      "with_check": "(auth.uid() = user_id)"
+    },
+    {
+      "schemaname": "public",
+      "tablename": "user_content_progress",
+      "policyname": "Users can read their own lesson progress",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "(auth.uid() = user_id)",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "user_content_progress",
+      "policyname": "Users can update their own lesson progress",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "UPDATE",
+      "qual": "(auth.uid() = user_id)",
+      "with_check": "(auth.uid() = user_id)"
+    },
+    {
+      "schemaname": "public",
+      "tablename": "user_post_favorites",
+      "policyname": "Allow authenticated users to delete their own favorites",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "DELETE",
+      "qual": "(auth.uid() = user_id)",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "user_post_favorites",
+      "policyname": "Allow authenticated users to insert their own favorites",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "INSERT",
+      "qual": null,
+      "with_check": "(auth.uid() = user_id)"
+    },
+    {
+      "schemaname": "public",
+      "tablename": "user_post_favorites",
+      "policyname": "Allow authenticated users to read their own favorites",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(auth.uid() = user_id)",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "user_weekly_focus_progress",
+      "policyname": "user_weekly_focus_select_own",
+      "permissive": "PERMISSIVE",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(auth.uid() = user_id)",
+      "with_check": null
+    },
+    {
+      "schemaname": "storage",
+      "tablename": "objects",
+      "policyname": "Admins can manage all files 1ls6mjs_0",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "((bucket_id = 'portfolio-assets'::text) AND (( SELECT profiles.role\n   FROM profiles\n  WHERE (profiles.id = auth.uid())) = 'admin'::text))",
+      "with_check": null
+    },
+    {
+      "schemaname": "storage",
+      "tablename": "objects",
+      "policyname": "Admins can manage all files 1ls6mjs_1",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "INSERT",
+      "qual": null,
+      "with_check": "((bucket_id = 'portfolio-assets'::text) AND (( SELECT profiles.role\n   FROM profiles\n  WHERE (profiles.id = auth.uid())) = 'admin'::text))"
+    },
+    {
+      "schemaname": "storage",
+      "tablename": "objects",
+      "policyname": "Admins can manage all files 1ls6mjs_2",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "DELETE",
+      "qual": "((bucket_id = 'portfolio-assets'::text) AND (( SELECT profiles.role\n   FROM profiles\n  WHERE (profiles.id = auth.uid())) = 'admin'::text))",
+      "with_check": null
+    },
+    {
+      "schemaname": "storage",
+      "tablename": "objects",
+      "policyname": "Admins can manage all files 1ls6mjs_3",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "UPDATE",
+      "qual": "((bucket_id = 'portfolio-assets'::text) AND (( SELECT profiles.role\n   FROM profiles\n  WHERE (profiles.id = auth.uid())) = 'admin'::text))",
+      "with_check": null
+    },
+    {
+      "schemaname": "storage",
+      "tablename": "objects",
+      "policyname": "Allow admin delete from buckets",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "DELETE",
+      "qual": "(auth.role() = 'authenticated'::text)",
+      "with_check": null
+    },
+    {
+      "schemaname": "storage",
+      "tablename": "objects",
+      "policyname": "Allow admin insert to buckets",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "INSERT",
+      "qual": null,
+      "with_check": "(auth.role() = 'authenticated'::text)"
+    },
+    {
+      "schemaname": "storage",
+      "tablename": "objects",
+      "policyname": "Allow admin read access to buckets",
+      "permissive": "PERMISSIVE",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "(auth.role() = 'authenticated'::text)",
+      "with_check": null
+    }
+  ]
+}
